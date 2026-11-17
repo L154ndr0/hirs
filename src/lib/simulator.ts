@@ -18,7 +18,7 @@ interface ScenarioDef {
   ticketFactor: number; // multiplica el ticket base
 }
 
-export const SCENARIOS: ScenarioDef[] = [
+export const SCENARIOS: readonly [ScenarioDef, ScenarioDef, ScenarioDef] = [
   {
     id: "base",
     label: "Escenario Base",
@@ -60,23 +60,32 @@ export interface ScenarioResult {
   revenue: number;
 }
 
-export function computeScenarios(inquiries: number, ticket: number): ScenarioResult[] {
-  return SCENARIOS.map((s) => {
-    const q = Math.round(inquiries * s.volumeFactor);
-    const orders = Math.round(q * s.closeRate);
-    const t = Math.round(ticket * s.ticketFactor);
-    return {
-      id: s.id,
-      label: s.label,
-      short: s.short,
-      description: s.description,
-      inquiries: q,
-      closeRatePct: Math.round(s.closeRate * 100),
-      orders,
-      ticket: t,
-      revenue: orders * t,
-    };
-  });
+function computeScenario(s: ScenarioDef, inquiries: number, ticket: number): ScenarioResult {
+  const q = Math.round(inquiries * s.volumeFactor);
+  const orders = Math.round(q * s.closeRate);
+  const t = Math.round(ticket * s.ticketFactor);
+  return {
+    id: s.id,
+    label: s.label,
+    short: s.short,
+    description: s.description,
+    inquiries: q,
+    closeRatePct: Math.round(s.closeRate * 100),
+    orders,
+    ticket: t,
+    revenue: orders * t,
+  };
+}
+
+export type ScenarioTuple = [base: ScenarioResult, fase1: ScenarioResult, fase2: ScenarioResult];
+
+export function computeScenarios(inquiries: number, ticket: number): ScenarioTuple {
+  const [base, fase1, fase2] = SCENARIOS;
+  return [
+    computeScenario(base, inquiries, ticket),
+    computeScenario(fase1, inquiries, ticket),
+    computeScenario(fase2, inquiries, ticket),
+  ];
 }
 
 /** Brecha mensual entre el cierre manual actual y la estructura automatizada (Fase 2). */

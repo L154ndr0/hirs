@@ -1,23 +1,48 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { Navbar } from "@/components/hirs/Navbar";
+import { Hero } from "@/components/hirs/Hero";
+import { Findings } from "@/components/hirs/Findings";
+import { FlowTabs } from "@/components/hirs/FlowTabs";
+import { ImpactChart } from "@/components/hirs/ImpactChart";
+import { Roadmap } from "@/components/hirs/Roadmap";
+import { Booking } from "@/components/hirs/Booking";
+import { Footer } from "@/components/hirs/Footer";
+import { WhatsAppFloat } from "@/components/hirs/WhatsAppFloat";
 
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
+const title = "HIRS Clothing | Diagnóstico Estratégico de Crecimiento";
+const description =
+  "Auditoría de conversión, Meta Ads y e-commerce para HIRS Clothing en Valencia: hallazgos, simulador de cierre y plan en 2 fases con Cashea, BCV y Pago Móvil.";
+
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title },
+      { name: "description", content: description },
+      { property: "og:title", content: title },
+      { property: "og:description", content: description },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: title },
+      { name: "twitter:description", content: description },
+    ],
+  }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
+    <div className="min-h-screen bg-background text-foreground">
+      <Navbar />
+      <main>
+        <Hero />
+        <Findings />
+        <FlowTabs />
+        <ImpactChart />
+        <Roadmap />
+        <Booking />
+      </main>
+      <Footer />
+      <WhatsAppFloat />
     </div>
   );
 }

@@ -34,7 +34,7 @@ describe("Cita por WhatsApp", () => {
   it("abre el número +58 416-3459337 con el día y bloque elegidos", () => {
     const url = whatsappLink(buildBookingMessage("Jueves", "Tarde"));
     expect(url.startsWith("https://wa.me/584163459337?text=")).toBe(true);
-    const text = decodeURIComponent(url.split("text=")[1]);
+    const text = decodeURIComponent(url.split("text=")[1] ?? "");
     expect(text).toContain("Jueves");
     expect(text).toContain("tarde");
     expect(text).toContain("HIRS Clothing");
