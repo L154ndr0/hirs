@@ -156,7 +156,7 @@ export function ImpactChart() {
                     tickLine={false}
                     axisLine={false}
                     width={36}
-                    domain={[0, 30]}
+                    domain={[0, 40]}
                     tick={{ fill: "var(--bone-muted)", fontSize: 11 }}
                     tickFormatter={(v: number) => `${v}%`}
                   />
