@@ -9,7 +9,7 @@ const columns = [
     items: [
       "Pasar del botón Promocionar a Meta Ads Manager con creativos de modelo puesto (“NEW IN”).",
       "Activar la automatización oficial Comentario-a-DM: precio en USD/BCV y filtro de tallas en segundos.",
-      "Ordenar el catálogo por drops en atom.bio, sin anuncios de terceros.",
+      "Ordenar el catálogo por drops .",
     ],
   },
   {
@@ -17,11 +17,11 @@ const columns = [
     phase: "Fase 2",
     title: "Infraestructura de Escala",
     items: [
-      "Tienda propia en WordPress + WooCommerce, evitando la comisión extra del 2% de Shopify en Venezuela.",
+      "Tienda propia en WordPress + WooCommerce.",
       "Cálculo dual de precios con tasa BCV y Pago Móvil C2P automático.",
       "Afiliación e integración de Cashea para compras en cuotas.",
       "Meta Píxel + CAPI para medir compras reales.",
-      "Verificación por video de Google Business Profile en Valencia.",
+      "Verificación por video de Google Business Profile.",
     ],
   },
 ];

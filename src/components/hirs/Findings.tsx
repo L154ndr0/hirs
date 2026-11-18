@@ -24,7 +24,7 @@ const findings = [
     title: "Anuncio activo limitado por “Promocionar”",
     stat: "17",
     statLabel: "ubicaciones de Ads Manager sin usar",
-    body: "La campaña vigente desde el 16 de noviembre de 2026 (ID 1428237309081155) corre como Boost Post con hashtags en el copy y fotos planas, sin segmentación avanzada, creativos con modelo puesto (“NEW IN”) ni medición real de compras (CAPI).",
+    body: "La campaña vigente desde el 16 de noviembre de 2026 corre como Boost Post con hashtags en el copy y fotos planas, sin segmentación avanzada, creativos con modelo puesto (“NEW IN”) ni medición real de compras (CAPI).",
   },
   {
     icon: Store,
@@ -32,7 +32,7 @@ const findings = [
     title: "Techo del Link-in-Bio frente a Cashea y BCV",
     stat: "0",
     statLabel: "pasos de pago automáticos hoy",
-    body: "Un enlace puente sin stock en vivo por tallas ni checkout con tasa BCV automática, Pago Móvil C2P y Cashea da ventaja a competidores nacionales que ya muestran iniciales en cuotas sin interés.",
+    body: "Un enlace puente sin stock en vivo por tallas ni checkout con tasa BCV automática, Pago Móvil y Cashea da ventaja a competidores nacionales que ya muestran iniciales en cuotas sin interés.",
   },
 ];
 
