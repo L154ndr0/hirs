@@ -5,7 +5,6 @@ import { Findings } from "@/components/hirs/Findings";
 import { FlowTabs } from "@/components/hirs/FlowTabs";
 import { ImpactChart } from "@/components/hirs/ImpactChart";
 import { Roadmap } from "@/components/hirs/Roadmap";
-import { Booking } from "@/components/hirs/Booking";
 import { Footer } from "@/components/hirs/Footer";
 import { WhatsAppFloat } from "@/components/hirs/WhatsAppFloat";
 
@@ -39,7 +38,6 @@ function Index() {
         <FlowTabs />
         <ImpactChart />
         <Roadmap />
-        <Booking />
       </main>
       <Footer />
       <WhatsAppFloat />

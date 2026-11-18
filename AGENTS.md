@@ -31,5 +31,5 @@ use the editor.
 
 ## Project rules
 
-- The HIRS proposal is one scrolling page at `/` built from section components in `src/components/hirs/`; sections link with in-page anchors because the brief asks for smooth scroll to the booking block.
+- The HIRS proposal is one scrolling page at `/` built from section components in `src/components/hirs/`; sections link with in-page anchors so it reads as one continuous proposal.
 - Simulator math and WhatsApp/email link building live in `src/lib/simulator.ts` and `src/lib/contact.ts` (covered by `src/test/simulator.test.ts`) so UI and tests share one source of numbers.

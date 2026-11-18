@@ -1,3 +1,4 @@
+import { whatsappLink } from "@/lib/contact";
 import { Button } from "@/components/ui/button";
 
 const links = [
@@ -31,7 +32,7 @@ export function Navbar() {
             ))}
           </ul>
           <Button asChild variant="gold" size="sm">
-            <a href="#agenda">Agendar</a>
+            <a href={whatsappLink()} target="_blank" rel="noopener noreferrer">Agendar</a>
           </Button>
         </div>
       </nav>

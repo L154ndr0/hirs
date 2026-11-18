@@ -1,3 +1,4 @@
+import { whatsappLink } from "@/lib/contact";
 import { ArrowDown, CalendarClock } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import heroImg from "@/assets/hero-model.jpg";
@@ -38,7 +39,7 @@ export function Hero() {
 
           <div className="mt-10 flex flex-col gap-3 sm:flex-row">
             <Button asChild variant="gold" size="xl">
-              <a href="#agenda">
+              <a href={whatsappLink()} target="_blank" rel="noopener noreferrer">
                 <CalendarClock /> Agendar Diagnóstico Express (15 min)
               </a>
             </Button>
